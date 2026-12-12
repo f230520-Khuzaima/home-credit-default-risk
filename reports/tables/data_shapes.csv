@@ -1,0 +1,4 @@
+file,rows,columns
+application_train.csv,307511,122
+application_test.csv,48744,121
+HomeCredit_columns_description.csv,219,5

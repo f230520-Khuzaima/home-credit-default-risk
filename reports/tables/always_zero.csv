@@ -1,0 +1,5 @@
+measure,value
+accuracy percent,91.92732408237595
+recall for TARGET = 1,0.0
+true positives,0.0
+false negatives,17377.0

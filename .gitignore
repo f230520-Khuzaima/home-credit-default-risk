@@ -1,0 +1,13 @@
+data/
+.venv/
+course_material/
+brief/
+Build_Brief_Home_Credit.docx
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+submission/
+submission_review.zip
+reports/report.docx
+for_khuzaima/
+for_saad/

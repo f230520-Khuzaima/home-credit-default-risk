@@ -1,0 +1,12 @@
+check,value
+TARGET = 1 percent,8.072881945686495
+DAYS_EMPLOYED = 365243 rows,55374.0
+ORGANIZATION_TYPE = XNA rows,55374.0
+rows with both,55374.0
+pensioner percent in sentinel rows,99.96027016289233
+CODE_GENDER = XNA rows,4.0
+NAME_FAMILY_STATUS = Unknown rows,2.0
+AMT_INCOME_TOTAL max,117000000.0
+columns more than 50 percent missing,41.0
+OWN_CAR_AGE missing rows,202929.0
+percent of them with FLAG_OWN_CAR = N,99.9975360840491
