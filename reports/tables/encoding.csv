@@ -1,0 +1,14 @@
+column,categories_in_training,encoding
+NAME_CONTRACT_TYPE,2,one-hot
+CODE_GENDER,2,one-hot
+FLAG_OWN_CAR,2,one-hot
+FLAG_OWN_REALTY,2,one-hot
+NAME_TYPE_SUITE,8,one-hot
+NAME_INCOME_TYPE,8,one-hot
+NAME_EDUCATION_TYPE,5,one-hot
+NAME_FAMILY_STATUS,5,one-hot
+NAME_HOUSING_TYPE,6,one-hot
+OCCUPATION_TYPE,19,frequency
+WEEKDAY_APPR_PROCESS_START,7,one-hot
+ORGANIZATION_TYPE,58,frequency
+EMERGENCYSTATE_MODE,3,one-hot

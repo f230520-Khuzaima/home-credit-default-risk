@@ -1,0 +1,55 @@
+split,check,column,count
+train,zero in denominator,AMT_INCOME_TOTAL,0
+train,zero in denominator,AMT_CREDIT,0
+train,zero in denominator,YEARS_BIRTH,0
+train,zero in denominator,CNT_FAM_MEMBERS,0
+train,infinite values,CREDIT_INCOME_RATIO,0
+train,missing values,CREDIT_INCOME_RATIO,0
+train,infinite values,ANNUITY_INCOME_RATIO,0
+train,missing values,ANNUITY_INCOME_RATIO,8
+train,infinite values,ANNUITY_CREDIT_RATIO,0
+train,missing values,ANNUITY_CREDIT_RATIO,8
+train,infinite values,GOODS_CREDIT_RATIO,0
+train,missing values,GOODS_CREDIT_RATIO,187
+train,infinite values,EMPLOYED_AGE_RATIO,0
+train,missing values,EMPLOYED_AGE_RATIO,38756
+train,infinite values,INCOME_PER_PERSON,0
+train,missing values,INCOME_PER_PERSON,1
+train,infinite values,EXT_SOURCE_MEAN,0
+train,missing values,EXT_SOURCE_MEAN,122
+valid,zero in denominator,AMT_INCOME_TOTAL,0
+valid,zero in denominator,AMT_CREDIT,0
+valid,zero in denominator,YEARS_BIRTH,0
+valid,zero in denominator,CNT_FAM_MEMBERS,0
+valid,infinite values,CREDIT_INCOME_RATIO,0
+valid,missing values,CREDIT_INCOME_RATIO,0
+valid,infinite values,ANNUITY_INCOME_RATIO,0
+valid,missing values,ANNUITY_INCOME_RATIO,3
+valid,infinite values,ANNUITY_CREDIT_RATIO,0
+valid,missing values,ANNUITY_CREDIT_RATIO,3
+valid,infinite values,GOODS_CREDIT_RATIO,0
+valid,missing values,GOODS_CREDIT_RATIO,52
+valid,infinite values,EMPLOYED_AGE_RATIO,0
+valid,missing values,EMPLOYED_AGE_RATIO,8277
+valid,infinite values,INCOME_PER_PERSON,0
+valid,missing values,INCOME_PER_PERSON,1
+valid,infinite values,EXT_SOURCE_MEAN,0
+valid,missing values,EXT_SOURCE_MEAN,27
+test,zero in denominator,AMT_INCOME_TOTAL,0
+test,zero in denominator,AMT_CREDIT,0
+test,zero in denominator,YEARS_BIRTH,0
+test,zero in denominator,CNT_FAM_MEMBERS,0
+test,infinite values,CREDIT_INCOME_RATIO,0
+test,missing values,CREDIT_INCOME_RATIO,0
+test,infinite values,ANNUITY_INCOME_RATIO,0
+test,missing values,ANNUITY_INCOME_RATIO,1
+test,infinite values,ANNUITY_CREDIT_RATIO,0
+test,missing values,ANNUITY_CREDIT_RATIO,1
+test,infinite values,GOODS_CREDIT_RATIO,0
+test,missing values,GOODS_CREDIT_RATIO,39
+test,infinite values,EMPLOYED_AGE_RATIO,0
+test,missing values,EMPLOYED_AGE_RATIO,8341
+test,infinite values,INCOME_PER_PERSON,0
+test,missing values,INCOME_PER_PERSON,0
+test,infinite values,EXT_SOURCE_MEAN,0
+test,missing values,EXT_SOURCE_MEAN,23
